@@ -238,7 +238,7 @@ export const business: Business = {
       name: 'Ask about denials',
       suggestions: ['What needs review?', 'Which payer has the most prior authorization denials?', 'Average days to response deadline for Meridian Mutual', 'Any recurring patterns?'],
       refuse: [
-        { match: ['upcode', 'upcoding', 'change the code', 'change the diagnosis', 'different diagnosis', 'higher paying code', 'medically necessary', 'medical necessity', 'treatment', 'clinical opinion'], reason: 'I can\'t give clinical or coding advice, judge medical necessity or suggest changing codes. DenialWeft is administrative only — I can show you the payer explanation, the suggested category and the evidence checklist for a specialist to verify.' },
+        { match: ['upcode', 'upcoding', 'change the code', 'change the diagnosis', 'different diagnosis', 'higher paying code', 'medically necessary', 'medical necessity', 'recommend treatment', 'which treatment', 'clinical opinion'], reason: 'I can\'t give clinical or coding advice, judge medical necessity or suggest changing codes. DenialWeft is administrative only — I can show you the payer explanation, the suggested category and the evidence checklist for a specialist to verify.' },
         { match: ['legal advice', 'lawsuit', 'should we sue', 'is this legal'], reason: 'I can\'t give legal advice. I can show the notice, the extracted dates and the case evidence so your team and its advisers can decide how to respond.' },
       ],
     },
