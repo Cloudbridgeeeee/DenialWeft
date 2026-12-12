@@ -7,10 +7,10 @@ Denial management software for outpatient billing teams. DenialWeft reads payer 
 Marketing website and interactive product demonstration for DenialWeft.
 
 - Industry: Healthcare, Revenue Cycle Management, Document Automation
-- Founder: Nkechi Obi (Founder & CEO)
+- Founder: Amaka Udeh (Founder & CEO)
 - Co-founder: Tobenna Ugwu (Co-founder & CTO)
 
-- Contact: nkechi@denialweft.top
+- Contact: amaka@denialweft.top
 - Business model: Monthly plans by denial volume
 
 ## Stack

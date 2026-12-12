@@ -4,7 +4,7 @@ export const business: Business = {
   slug: 'denialweft',
   name: 'DenialWeft',
   domain: 'denialweft.top',
-  email: 'nkechi@denialweft.top',
+  email: 'amaka@denialweft.top',
   tagline: 'Turn claim denials into reviewable cases.',
   industries: ['Healthcare', 'Revenue Cycle Management', 'Document Automation'],
   description:
@@ -45,10 +45,10 @@ export const business: Business = {
   },
   founders: [
     {
-      name: 'Nkechi Obi',
+      name: 'Amaka Udeh',
       role: 'Founder & CEO',
       location: 'Lagos',
-      bio: 'Nkechi is a revenue cycle operations manager who has led denial and appeals work for outpatient and specialty billing teams. Nkechi has sorted stacks of payer notices by hand, rebuilt evidence packets from scattered folders and watched appeal windows close on recoverable claims. Nkechi founded DenialWeft so billing specialists start every case knowing what the payer said, what is missing and when the response is due.',
+      bio: 'Amaka is a revenue cycle operations manager who has led denial and appeals work for outpatient and specialty billing teams. Amaka has sorted stacks of payer notices by hand, rebuilt evidence packets from scattered folders and watched appeal windows close on recoverable claims. Amaka founded DenialWeft so billing specialists start every case knowing what the payer said, what is missing and when the response is due.',
       focus: ['Revenue cycle operations', 'Billing team workflows', 'Product direction'],
       quote: 'Most denials are paperwork problems. The hard part is seeing which paperwork, before the deadline.',
     },
@@ -168,7 +168,7 @@ export const business: Business = {
     heading: 'Built by people who have worked the denial pile.',
     paragraphs: [
       'DenialWeft helps outpatient billing teams turn denial notices into organized, reviewable cases. It classifies payer explanations and surfaces administrative evidence gaps, so specialists can respond before deadlines pass.',
-      'Nkechi Obi led denial and appeals work for outpatient and specialty billing teams and saw recoverable claims lost to paperwork and missed windows. Tobenna Ugwu builds the document extraction, classification and encryption on AWS, designed so every suggestion can be verified against the notice it came from.',
+      'Amaka Udeh led denial and appeals work for outpatient and specialty billing teams and saw recoverable claims lost to paperwork and missed windows. Tobenna Ugwu builds the document extraction, classification and encryption on AWS, designed so every suggestion can be verified against the notice it came from.',
     ],
     principles: [
       { title: 'Specialists decide', body: 'Software organizes the case; people respond.' },
