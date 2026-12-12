@@ -1,0 +1,16 @@
+{
+  "name": "DenialWeft",
+  "short_name": "DenialWeft",
+  "description": "Denial management software for outpatient billing teams. DenialWeft reads payer denial notices, classifies the explanation against your own denial taxonomy and lists the administrative evidence a case is likely missing — so billing specialists can verify each case and respond on time.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8f4ee",
+  "theme_color": "#f8f4ee",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
