@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
-  <defs>
-    <radialGradient id="r" cx="0.8" cy="0" r="0.9"><stop offset="0" stop-color="#6e2a6a" stop-opacity=".35"/><stop offset="1" stop-color="#f8f4ee" stop-opacity="0"/></radialGradient>
-    <radialGradient id="r2" cx="0.05" cy="1" r="0.7"><stop offset="0" stop-color="#56785f" stop-opacity=".25"/><stop offset="1" stop-color="#f8f4ee" stop-opacity="0"/></radialGradient>
-  </defs>
-  <rect width="1200" height="630" fill="#f8f4ee"/>
-  <rect width="1200" height="630" fill="url(#r)"/>
-  <rect width="1200" height="630" fill="url(#r2)"/>
-  <g transform="translate(80 90) scale(1.4)"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6e2a6a"/><stop offset="1" stop-color="#56785f"/></linearGradient></defs><rect x="4" y="4" width="56" height="56" rx="16" fill="url(#g)"/><path d="M12 38c6-8 10-8 16 0s10 8 16 0 8-8 10-6" fill="none" stroke="#b88a5c" stroke-width="5" stroke-linecap="round"/><path d="M12 26c6-8 10-8 16 0s10 8 16 0 8-8 10-6" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="4" stroke-linecap="round"/></g>
-  <text x="190" y="150" font-family="DM Serif Display, sans-serif" font-size="54" font-weight="600" fill="#25152b">DenialWeft</text>
-  <text x="80" y="330" font-family="DM Serif Display, sans-serif" font-size="72" font-weight="400" fill="#25152b">Turn claim denials into</text>
-  <text x="80" y="414" font-family="DM Serif Display, sans-serif" font-size="72" font-weight="400" fill="#25152b">reviewable cases.</text>
-  <text x="80" y="560" font-family="monospace" font-size="24" fill="#6e2a6a" letter-spacing="4">HEALTHCARE  ·  REVENUE CYCLE MANAGEMENT  ·  DOCUMENT AUTOMATION</text>
+  <rect width="1200" height="630" fill="#f4f4f1"/>
+  <rect x="770" y="0" width="430" height="630" fill="#262f63"/>
+  <g transform="translate(80 78) scale(0.9)"><rect x="4" y="4" width="56" height="56" rx="16" fill="#262f63" /><path d="M12 38c6-8 10-8 16 0s10 8 16 0 8-8 10-6" fill="none" stroke="#6fcfb4" stroke-width="5" stroke-linecap="round" /><path d="M12 26c6-8 10-8 16 0s10 8 16 0 8-8 10-6" fill="none" stroke="#f4f4f1" stroke-opacity=".8" stroke-width="4" stroke-linecap="round" /></g>
+  <text x="152" y="122" font-family="Schibsted Grotesk, Inter, Helvetica, Arial, sans-serif" font-size="38" font-weight="600" fill="#101323" letter-spacing="-1">DenialWeft</text>
+  <text x="80" y="270" font-family="Schibsted Grotesk, Inter, Helvetica, Arial, sans-serif" font-size="56" font-weight="600" fill="#101323" letter-spacing="-2">Every denial notice</text>
+  <text x="80" y="338" font-family="Schibsted Grotesk, Inter, Helvetica, Arial, sans-serif" font-size="56" font-weight="600" fill="#101323" letter-spacing="-2">becomes a case your</text>
+  <text x="80" y="406" font-family="Schibsted Grotesk, Inter, Helvetica, Arial, sans-serif" font-size="56" font-weight="600" fill="#101323" letter-spacing="-2">team can actually</text>
+  <text x="80" y="474" font-family="Schibsted Grotesk, Inter, Helvetica, Arial, sans-serif" font-size="56" font-weight="600" fill="#101323" letter-spacing="-2">work.</text>
+  <rect x="80" y="512" width="160" height="6" rx="3" fill="#6fcfb4"/>
+  <g transform="translate(820 150) scale(3.2)"><rect x="4" y="4" width="56" height="56" rx="16" fill="#6fcfb4" /><path d="M12 38c6-8 10-8 16 0s10 8 16 0 8-8 10-6" fill="none" stroke="#f4f4f1" stroke-width="5" stroke-linecap="round" /><path d="M12 26c6-8 10-8 16 0s10 8 16 0 8-8 10-6" fill="none" stroke="#262f63" stroke-opacity=".8" stroke-width="4" stroke-linecap="round" /></g>
+  <text x="820" y="420" font-family="Schibsted Grotesk, Inter, Helvetica, Arial, sans-serif" font-size="26" fill="#f4f4f1" fill-opacity=".85">Turn claim denials</text>
+  <text x="820" y="454" font-family="Schibsted Grotesk, Inter, Helvetica, Arial, sans-serif" font-size="26" fill="#f4f4f1" fill-opacity=".85">into reviewable cases.</text>
 </svg>
