@@ -1,23 +1,23 @@
 /* Brand tokens for DenialWeft. Ink indigo and clinic mint: calm and clinical without feeling cold.
    Generated from the theme in src/config/business.ts. */
 @theme {
-  --font-display: "Schibsted Grotesk", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-display: "Fraunces", ui-serif, Georgia, serif;
   --font-sans: "Schibsted Grotesk", ui-sans-serif, system-ui, -apple-system, sans-serif;
   --font-mono: "Geist Mono", ui-monospace, "SF Mono", Menlo, monospace;
 
-  --color-canvas: #f4f4f1;
-  --color-surface: #fbfbfa;
-  --color-raised: #e4e4e3;
+  --color-canvas: #f2efe6;
+  --color-surface: #faf9f6;
+  --color-raised: #e2e0d8;
   --color-ink: #101323;
-  --color-soft: #50525d;
-  --color-faint: #8d8f94;
+  --color-soft: #4f515a;
+  --color-faint: #8c8c8e;
   --color-line: #101323;
   --color-accent: #262f63;
   --color-accent2: #6fcfb4;
-  --color-accent3: #c7e7dc;
-  --color-mint: #d9dadf;
+  --color-accent3: #c5e4d5;
+  --color-mint: #d7d6d5;
   --color-deep: #1b2247;
-  --color-on-accent: #f4f4f1;
+  --color-on-accent: #f2efe6;
   --color-good: #2f7d5b;
   --color-warn: #c98a1e;
   --color-bad: #c2412d;
@@ -29,6 +29,6 @@
 
 :root {
   color-scheme: light;
-  --display-weight: 600;
-  --display-tracking: -0.03em;
+  --display-weight: 500;
+  --display-tracking: -0.02em;
 }

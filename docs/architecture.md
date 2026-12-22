@@ -1,4 +1,4 @@
-# DenialWeft — proposed AWS architecture
+# DenialWeft: proposed AWS architecture
 
 DenialWeft is designed on AWS to organize denial notices into work queues and surface administrative documentation gaps. Textract extracts scanned notices, Bedrock classifies denial explanations with a customer-configured taxonomy, and billing specialists verify classifications, deadlines and evidence before responding.
 
@@ -47,16 +47,16 @@ Manages the encryption keys for documents and case records that may contain prot
 
 ## Principles
 
-- **PHI handled carefully** — Encrypted with managed keys, least-privilege access and minimum necessary data on screen.
-- **Your taxonomy** — Classifications use the denial reasons your team configures.
-- **Administrative scope** — The system organizes paperwork; it never assesses care.
+- **PHI handled carefully**. Encrypted with managed keys, least-privilege access and minimum necessary data on screen.
+- **Your taxonomy**. Classifications use the denial reasons your team configures.
+- **Administrative scope**. The system organizes paperwork; it never assesses care.
 
 ## Safeguards
 
-- **Specialists verify everything** — Classifications, deadlines and evidence lists are suggestions until a billing specialist confirms them.
-- **No clinical or coding advice** — DenialWeft never judges medical necessity or suggests changing diagnosis or procedure codes.
-- **Not legal advice** — Deadlines and checklists are administrative aids; your team and advisers own every response.
-- **Protected health information** — KMS-managed encryption, role-based access, audit logs and only the fields each task needs.
+- **Specialists verify everything**. Classifications, deadlines and evidence lists are suggestions until a billing specialist confirms them.
+- **No clinical or coding advice**. DenialWeft never judges medical necessity or suggests changing diagnosis or procedure codes.
+- **Not legal advice**. Deadlines and checklists are administrative aids; your team and advisers own every response.
+- **Protected health information**. KMS-managed encryption, role-based access, audit logs and only the fields each task needs.
 
 ## MVP scope
 
